@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="936" viewBox="0 0 960 936" style="background:#ffffff;font-family:'Microsoft YaHei','PingFang SC',sans-serif;">
+<text x="24" y="34" font-size="18" font-weight="700" fill="#0f172a">数值分析各知识点分值与考频排行（10套卷）</text>
+<text x="24" y="54" font-size="12" fill="#64748b">按折合总分降序排列，颜色对应所属章节</text>
+<text x="380" y="86" text-anchor="end" font-size="12" fill="#1e293b">9.3 正交变换（Householder 与 Givens）及 QR 分解</text>
+<rect x="390" y="73" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="73" width="380.0" height="16" rx="3" fill="#f97316"/>
+<text x="778.0" y="85" font-size="12" font-weight="600" fill="#0f172a">88.0分 (8.8%) · 12次</text>
+<text x="380" y="114" text-anchor="end" font-size="12" fill="#1e293b">8.3 线性多步法构造方法与阶数分析</text>
+<rect x="390" y="101" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="101" width="280.7" height="16" rx="3" fill="#14b8a6"/>
+<text x="678.7" y="113" font-size="12" font-weight="600" fill="#0f172a">65.0分 (6.5%) · 7次</text>
+<text x="380" y="142" text-anchor="end" font-size="12" fill="#1e293b">5.3 埃尔米特(Hermite)插值与带导数插值</text>
+<rect x="390" y="129" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="129" width="272.0" height="16" rx="3" fill="#ef4444"/>
+<text x="670.0" y="141" font-size="12" font-weight="600" fill="#0f172a">63.0分 (6.3%) · 11次</text>
+<text x="380" y="170" text-anchor="end" font-size="12" fill="#1e293b">7.4 高斯(Gauss)型求积公式与区间变换</text>
+<rect x="390" y="157" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="157" width="250.5" height="16" rx="3" fill="#ec4899"/>
+<text x="648.5" y="169" font-size="12" font-weight="600" fill="#0f172a">58.0分 (5.8%) · 11次</text>
+<text x="380" y="198" text-anchor="end" font-size="12" fill="#1e293b">3.2 矩阵三角分解（Doolittle / Cholesky 分解）</text>
+<rect x="390" y="185" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="185" width="250.5" height="16" rx="3" fill="#10b981"/>
+<text x="648.5" y="197" font-size="12" font-weight="600" fill="#0f172a">58.0分 (5.8%) · 10次</text>
+<text x="380" y="226" text-anchor="end" font-size="12" fill="#1e293b">6.2 离散数据的最小二乘曲线拟合</text>
+<rect x="390" y="213" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="213" width="246.1" height="16" rx="3" fill="#8b5cf6"/>
+<text x="644.1" y="225" font-size="12" font-weight="600" fill="#0f172a">57.0分 (5.7%) · 9次</text>
+<text x="380" y="254" text-anchor="end" font-size="12" fill="#1e293b">2.2 不动点迭代法与收敛性分析</text>
+<rect x="390" y="241" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="241" width="237.5" height="16" rx="3" fill="#0ea5e9"/>
+<text x="635.5" y="253" font-size="12" font-weight="600" fill="#0f172a">55.0分 (5.5%) · 10次</text>
+<text x="380" y="282" text-anchor="end" font-size="12" fill="#1e293b">2.3 牛顿(Newton)迭代法与收敛阶</text>
+<rect x="390" y="269" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="269" width="214.8" height="16" rx="3" fill="#0ea5e9"/>
+<text x="612.8" y="281" font-size="12" font-weight="600" fill="#0f172a">49.8分 (5.0%) · 7次</text>
+<text x="380" y="310" text-anchor="end" font-size="12" fill="#1e293b">6.1 内积空间、正交多项式与最佳平方逼近</text>
+<rect x="390" y="297" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="297" width="209.4" height="16" rx="3" fill="#8b5cf6"/>
+<text x="607.4" y="309" font-size="12" font-weight="600" fill="#0f172a">48.5分 (4.9%) · 14次</text>
+<text x="380" y="338" text-anchor="end" font-size="12" fill="#1e293b">7.2 插值型求积公式与代数精度</text>
+<rect x="390" y="325" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="325" width="187.8" height="16" rx="3" fill="#ec4899"/>
+<text x="585.8" y="337" font-size="12" font-weight="600" fill="#0f172a">43.5分 (4.3%) · 6次</text>
+<text x="380" y="366" text-anchor="end" font-size="12" fill="#1e293b">4.1 迭代法收敛性理论与谱半径分析</text>
+<rect x="390" y="353" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="353" width="185.7" height="16" rx="3" fill="#f59e0b"/>
+<text x="583.7" y="365" font-size="12" font-weight="600" fill="#0f172a">43.0分 (4.3%) · 8次</text>
+<text x="380" y="394" text-anchor="end" font-size="12" fill="#1e293b">4.2 经典迭代法（Jacobi、Gauss-Seidel、SOR 与 Richardson）</text>
+<rect x="390" y="381" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="381" width="180.3" height="16" rx="3" fill="#f59e0b"/>
+<text x="578.3" y="393" font-size="12" font-weight="600" fill="#0f172a">41.8分 (4.2%) · 10次</text>
+<text x="380" y="422" text-anchor="end" font-size="12" fill="#1e293b">3.3 向量与矩阵范数及条件数</text>
+<rect x="390" y="409" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="409" width="164.1" height="16" rx="3" fill="#10b981"/>
+<text x="562.1" y="421" font-size="12" font-weight="600" fill="#0f172a">38.0分 (3.8%) · 7次</text>
+<text x="380" y="450" text-anchor="end" font-size="12" fill="#1e293b">1.2 误差传播与有效数字运算</text>
+<rect x="390" y="437" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="437" width="142.5" height="16" rx="3" fill="#2563eb"/>
+<text x="540.5" y="449" font-size="12" font-weight="600" fill="#0f172a">33.0分 (3.3%) · 11次</text>
+<text x="380" y="478" text-anchor="end" font-size="12" fill="#1e293b">5.2 插值余项与截断误差分析</text>
+<rect x="390" y="465" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="465" width="131.7" height="16" rx="3" fill="#ef4444"/>
+<text x="529.7" y="477" font-size="12" font-weight="600" fill="#0f172a">30.5分 (3.0%) · 11次</text>
+<text x="380" y="506" text-anchor="end" font-size="12" fill="#1e293b">8.1 单步法局部截断误差与收敛阶分析</text>
+<rect x="390" y="493" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="493" width="108.0" height="16" rx="3" fill="#14b8a6"/>
+<text x="506.0" y="505" font-size="12" font-weight="600" fill="#0f172a">25.0分 (2.5%) · 3次</text>
+<text x="380" y="534" text-anchor="end" font-size="12" fill="#1e293b">5.4 牛顿(Newton)插值与差商性质</text>
+<rect x="390" y="521" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="521" width="82.0" height="16" rx="3" fill="#ef4444"/>
+<text x="480.0" y="533" font-size="12" font-weight="600" fill="#0f172a">19.0分 (1.9%) · 6次</text>
+<text x="380" y="562" text-anchor="end" font-size="12" fill="#1e293b">7.5 理查森(Richardson)外推加速算法</text>
+<rect x="390" y="549" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="549" width="82.0" height="16" rx="3" fill="#ec4899"/>
+<text x="480.0" y="561" font-size="12" font-weight="600" fill="#0f172a">19.0分 (1.9%) · 4次</text>
+<text x="380" y="590" text-anchor="end" font-size="12" fill="#1e293b">9.1 乘幂法与矩阵特征值基本性质</text>
+<rect x="390" y="577" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="577" width="77.7" height="16" rx="3" fill="#f97316"/>
+<text x="475.7" y="589" font-size="12" font-weight="600" fill="#0f172a">18.0分 (1.8%) · 6次</text>
+<text x="380" y="618" text-anchor="end" font-size="12" fill="#1e293b">1.3 数值稳定性与避免有效数字损失</text>
+<rect x="390" y="605" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="605" width="75.6" height="16" rx="3" fill="#2563eb"/>
+<text x="473.6" y="617" font-size="12" font-weight="600" fill="#0f172a">17.5分 (1.8%) · 4次</text>
+<text x="380" y="646" text-anchor="end" font-size="12" fill="#1e293b">7.3 复化求积公式与应用</text>
+<rect x="390" y="633" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="633" width="75.6" height="16" rx="3" fill="#ec4899"/>
+<text x="473.6" y="645" font-size="12" font-weight="600" fill="#0f172a">17.5分 (1.8%) · 4次</text>
+<text x="380" y="674" text-anchor="end" font-size="12" fill="#1e293b">1.1 误差与有效数字的基本概念</text>
+<rect x="390" y="661" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="661" width="73.4" height="16" rx="3" fill="#2563eb"/>
+<text x="471.4" y="673" font-size="12" font-weight="600" fill="#0f172a">17.0分 (1.7%) · 6次</text>
+<text x="380" y="702" text-anchor="end" font-size="12" fill="#1e293b">2.1 隔根区间判定与二分法</text>
+<rect x="390" y="689" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="689" width="71.2" height="16" rx="3" fill="#0ea5e9"/>
+<text x="469.2" y="701" font-size="12" font-weight="600" fill="#0f172a">16.5分 (1.7%) · 6次</text>
+<text x="380" y="730" text-anchor="end" font-size="12" fill="#1e293b">3.1 高斯消去法与列主元消去法</text>
+<rect x="390" y="717" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="717" width="64.8" height="16" rx="3" fill="#10b981"/>
+<text x="462.8" y="729" font-size="12" font-weight="600" fill="#0f172a">15.0分 (1.5%) · 5次</text>
+<text x="380" y="758" text-anchor="end" font-size="12" fill="#1e293b">5.1 拉格朗日(Lagrange)插值与基函数性质</text>
+<rect x="390" y="745" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="745" width="64.8" height="16" rx="3" fill="#ef4444"/>
+<text x="462.8" y="757" font-size="12" font-weight="600" fill="#0f172a">15.0分 (1.5%) · 5次</text>
+<text x="380" y="786" text-anchor="end" font-size="12" fill="#1e293b">9.2 对称矩阵特征值的雅可比(Jacobi)方法</text>
+<rect x="390" y="773" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="773" width="56.1" height="16" rx="3" fill="#f97316"/>
+<text x="454.1" y="785" font-size="12" font-weight="600" fill="#0f172a">13.0分 (1.3%) · 2次</text>
+<text x="380" y="814" text-anchor="end" font-size="12" fill="#1e293b">5.5 分段低次插值与三次样条插值</text>
+<rect x="390" y="801" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="801" width="43.2" height="16" rx="3" fill="#ef4444"/>
+<text x="441.2" y="813" font-size="12" font-weight="600" fill="#0f172a">10.0分 (1.0%) · 2次</text>
+<text x="380" y="842" text-anchor="end" font-size="12" fill="#1e293b">8.2 改进欧拉(Euler)法与龙格-库塔(Runge-Kutta)法</text>
+<rect x="390" y="829" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="829" width="42.1" height="16" rx="3" fill="#14b8a6"/>
+<text x="440.1" y="841" font-size="12" font-weight="600" fill="#0f172a">9.8分 (1.0%) · 4次</text>
+<text x="380" y="870" text-anchor="end" font-size="12" fill="#1e293b">7.1 数值微分公式推导与误差分析</text>
+<rect x="390" y="857" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="857" width="38.9" height="16" rx="3" fill="#ec4899"/>
+<text x="436.9" y="869" font-size="12" font-weight="600" fill="#0f172a">9.0分 (0.9%) · 3次</text>
+<text x="380" y="898" text-anchor="end" font-size="12" fill="#1e293b">8.4 常微分方程数值解法的稳定性分析</text>
+<rect x="390" y="885" width="380" height="16" rx="3" fill="#f1f5f9"/>
+<rect x="390" y="885" width="29.1" height="16" rx="3" fill="#14b8a6"/>
+<text x="427.1" y="897" font-size="12" font-weight="600" fill="#0f172a">6.8分 (0.7%) · 3次</text>
+</svg>

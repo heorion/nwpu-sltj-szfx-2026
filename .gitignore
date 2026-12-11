@@ -1,0 +1,13 @@
+# 依赖
+.build/
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 原始试卷（体积大，不入库）
+/*.pdf
+!site/assets/*.pdf
+
+# 本地中间产物
+*.tmp
