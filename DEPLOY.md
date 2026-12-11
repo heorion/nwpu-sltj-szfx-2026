@@ -1,68 +1,28 @@
-# 部署到 GitHub Pages 操作说明
+# 部署状态与维护说明
 
-仓库名：`nwpu-sltj-szfx-2026`
-预期站点：`https://heorion.github.io/nwpu-sltj-szfx-2026/`
+仓库：`https://github.com/heorion/nwpu-sltj-szfx-2026`
+站点：**`https://heorion.github.io/nwpu-sltj-szfx-2026/`**
 
-本地仓库已初始化并完成首次提交（分支 `main`，commit `5e5a902`），只差推送和开启 Pages。
-
----
-
-## 一、在 GitHub 上创建空仓库
-
-打开 https://github.com/new
-
-- **Repository name**：`nwpu-sltj-szfx-2026`
-- **Visibility**：Public（Pages 免费版需要公开仓库）
-- ⚠️ **不要**勾选 Add a README / .gitignore / license —— 保持仓库完全为空
+> ✅ 已于 2026-12-11 完成部署：`main` 分支推送成功，Pages 的 `build_type` 已设为
+> `workflow`，首次 Actions 运行 `success`，首页与三份 PDF 线上均返回 HTTP 200。
 
 ---
 
-## 二、推送本地仓库
+## 一、当前配置（已生效，无需再操作）
 
-在 `数理统计数值分析` 目录下执行（Git Bash）：
+| 项目 | 值 |
+|---|---|
+| 分支 | `main`（远程跟踪已配置） |
+| Pages Source | **GitHub Actions**（`build_type: workflow`） |
+| 部署工作流 | `.github/workflows/deploy.yml` → 发布 `site/` 目录 |
+| HTTPS | 已强制启用 |
 
-```bash
-cd "C:/Users/whran/Desktop/数理统计数值分析"
-
-git remote add origin https://github.com/heorion/nwpu-sltj-szfx-2026.git
-git push -u origin main
-```
-
-若推送很慢，走 Clash 代理：
-
-```bash
-git -c http.proxy=http://127.0.0.1:7890 -c https.proxy=http://127.0.0.1:7890 \
-    push -u origin main
-```
-
-> 首次推送会弹窗要求登录。GitHub 已不支持账号密码，需要 **Personal Access Token**：
-> Settings → Developer settings → Personal access tokens → Tokens (classic) → Generate new token
-> 勾选 `repo` 权限，生成后把 token 当作密码粘贴。
+git 本地配置：`remote.origin.url`、`remote.origin.fetch`、`branch.main.remote`、
+`branch.main.merge` 均已设好。代理走 Clash `127.0.0.1:7890`。
 
 ---
 
-## 三、开启 Pages（GitHub Actions 模式）
-
-推送完成后，仓库页面 → **Settings** → 左侧 **Pages**：
-
-1. **Source** 选择 **GitHub Actions**（不要选 Deploy from a branch）
-2. 回到仓库 **Actions** 标签页，会看到 `Deploy to GitHub Pages` 工作流自动运行
-3. 首次运行约 1 分钟，完成后 Pages 面板会显示站点地址
-
-之后每次 `git push` 到 `main`，都会自动重新部署。
-
----
-
-## 四、验证清单
-
-- [ ] `https://heorion.github.io/nwpu-sltj-szfx-2026/` 能打开看板
-- [ ] 点击顶部三张下载卡片，PDF 能正常打开
-- [ ] 切换"数理统计 / 数值分析"按钮，图表与表格数据正常变化
-- [ ] 手机浏览器打开，布局不错乱
-
----
-
-## 五、后续更新内容
+## 二、日常更新流程
 
 改动源文件后，重新构建站点并推送：
 
@@ -80,12 +40,52 @@ git commit -m "update: 更新考点数据"
 git push
 ```
 
-> `.build/` 已加入 `.gitignore`，不会进仓库；这两个脚本只在本地运行。
+推送后等 Actions 跑完（约 1 分钟），刷新站点即可看到更新。
+
+### 推送凭据
+
+本次部署使用的 token **没有保存到任何文件或 git config**，已在会话中作废。
+下次推送时重新提供凭据，二选一：
+
+```bash
+# 方式 A：临时凭据文件（用完即删）
+printf 'protocol=https\nhost=github.com\nusername=heorion\npassword=<你的token>\n\n' > .git/.wbtmp
+git -c credential.helper="store --file=.git/.wbtmp" push
+rm -f .git/.wbtmp
+
+# 方式 B：长期凭据（明文存于用户目录，谨慎）
+git config --global credential.helper store
+git push        # 首次输入用户名 heorion + token 作为密码
+```
 
 ---
 
-## 六、若想改用自定义域名
+## 三、本地构建脚本
 
-1. 仓库 Settings → Pages → Custom domain 填入域名
-2. 在域名 DNS 添加 CNAME 记录指向 `heorion.github.io`
-3. 勾选 Enforce HTTPS（证书签发约需几分钟到几小时）
+| 脚本 | 作用 |
+|---|---|
+| `.build/md2pdf.py` | md → 带样式的 HTML → Chrome 无头打印 PDF（`--print-to-pdf`） |
+| `.build/build_site.py` | 复制资源到 `site/`，并把 PDF 下载卡片区注入首页 |
+
+两者均在 `.gitignore` 中，只在本地运行。依赖：Python 3.13 + Chrome
+（路径 `C:\Program Files\Google\Chrome\Application\chrome.exe`）。
+
+> 本机没有 pandoc / xelatex / weasyprint，所以走 Chrome 打印这条路线。
+
+---
+
+## 四、验证清单
+
+- [x] 首页 `https://heorion.github.io/nwpu-sltj-szfx-2026/` 返回 200
+- [x] `assets/1_知识点统计.pdf` — 643 KB
+- [x] `assets/2_试卷题目知识点对应.pdf` — 1044 KB
+- [x] `assets/3_考点考频与分值分布统计.pdf` — 439 KB
+- [ ] 手机浏览器抽查布局（建议自行确认一次）
+
+---
+
+## 五、自定义域名（可选）
+
+1. Settings → Pages → Custom domain 填入域名
+2. DNS 添加 CNAME 记录指向 `heorion.github.io`
+3. 勾选 Enforce HTTPS（证书签发需几分钟到几小时）
