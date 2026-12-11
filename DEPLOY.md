@@ -42,6 +42,22 @@ git push
 
 推送后等 Actions 跑完（约 1 分钟），刷新站点即可看到更新。
 
+### 如果部署失败在 `deploy-pages` 这一步
+
+典型报错：
+
+```
+##[error]Fetching artifact metadata failed. Is githubstatus.com reporting issues...
+##[error]No artifacts named "github-pages" were found for this workflow run.
+```
+
+这**通常不是配置问题**，而是 GitHub 侧临时故障（artifact 元数据拉取失败）。
+注意看前面 `upload-pages-artifact` 那一步往往是 `success` 的。
+
+处理方式：在 Actions 页面打开失败的运行，点右上角 **Re-run all jobs** 即可，
+一般重跑一次就过。若连续多次失败，检查 Settings → Pages 的 Source 是否仍为
+`GitHub Actions`（若被改动会退回 branch 模式）。
+
 ### 推送凭据
 
 本次部署使用的 token **没有保存到任何文件或 git config**，已在会话中作废。
