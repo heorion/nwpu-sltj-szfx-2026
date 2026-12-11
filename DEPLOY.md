@@ -1,7 +1,7 @@
 # 部署到 GitHub Pages 操作说明
 
 仓库名：`nwpu-sltj-szfx-2026`
-预期站点：`https://whran.github.io/nwpu-sltj-szfx-2026/`
+预期站点：`https://heorion.github.io/nwpu-sltj-szfx-2026/`
 
 本地仓库已初始化并完成首次提交（分支 `main`，commit `5e5a902`），只差推送和开启 Pages。
 
@@ -24,7 +24,7 @@
 ```bash
 cd "C:/Users/whran/Desktop/数理统计数值分析"
 
-git remote add origin https://github.com/whran/nwpu-sltj-szfx-2026.git
+git remote add origin https://github.com/heorion/nwpu-sltj-szfx-2026.git
 git push -u origin main
 ```
 
@@ -55,7 +55,7 @@ git -c http.proxy=http://127.0.0.1:7890 -c https.proxy=http://127.0.0.1:7890 \
 
 ## 四、验证清单
 
-- [ ] `https://whran.github.io/nwpu-sltj-szfx-2026/` 能打开看板
+- [ ] `https://heorion.github.io/nwpu-sltj-szfx-2026/` 能打开看板
 - [ ] 点击顶部三张下载卡片，PDF 能正常打开
 - [ ] 切换"数理统计 / 数值分析"按钮，图表与表格数据正常变化
 - [ ] 手机浏览器打开，布局不错乱
@@ -87,5 +87,5 @@ git push
 ## 六、若想改用自定义域名
 
 1. 仓库 Settings → Pages → Custom domain 填入域名
-2. 在域名 DNS 添加 CNAME 记录指向 `whran.github.io`
+2. 在域名 DNS 添加 CNAME 记录指向 `heorion.github.io`
 3. 勾选 Enforce HTTPS（证书签发约需几分钟到几小时）

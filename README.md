@@ -5,7 +5,7 @@
 
 ## 在线看板
 
-> **https://whran.github.io/nwpu-sltj-szfx-2026/**
+> **https://heorion.github.io/nwpu-sltj-szfx-2026/**
 
 交互式考点看板已通过 GitHub Pages 发布，支持章节筛选、指标排序与真题编号检索。
 
