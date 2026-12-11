@@ -1,13 +1,20 @@
-# 依赖
-.build/
+# 仓库只保留 Pages 发布所需内容：
+#   site/index.html
+#   site/assets/*.pdf
+#   .github/workflows/deploy.yml
+#
+# 原始试卷与源文件仅本地留存，不入库
+/*.pdf
+!site/assets/*.pdf
+_backup/
+.md
+!README.md
+
+# 系统与编辑器
 *.log
 .DS_Store
 Thumbs.db
 desktop.ini
-
-# 原始试卷（体积大，不入库）
-/*.pdf
-!site/assets/*.pdf
-
-# 本地中间产物
 *.tmp
+.vscode/
+.idea/
